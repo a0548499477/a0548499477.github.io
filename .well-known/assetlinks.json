@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.ctprojects.worklog",
+    "sha256_cert_fingerprints": ["83:66:18:3C:89:7A:B5:DF:CF:6C:21:09:B3:27:2F:5B:04:D5:8C:8F:F0:32:85:FF:4B:B8:7A:18:DA:02:6A:72"]
+  }
+}]
